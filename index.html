@@ -1,81 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>lnstagram</title>
-<style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <style>
+    /* Full-screen gradient background */
     body {
-        font-family: 'Arial', sans-serif;
-        background: linear-gradient(135deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 100vh;
-        margin: 0;
-        color: white;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af, #515bd4);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
     }
 
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Login container */
     .login-box {
-        background: rgba(0,0,0,0.7);
-        padding: 40px 30px;
-        border-radius: 15px;
-        width: 320px;
-        text-align: center;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.5);
+      text-align: center;
+      width: 300px;
     }
 
-    h1 {
-        font-family: 'Helvetica', sans-serif;
-        font-size: 28px;
-        margin-bottom: 20px;
-        color: #fff;
+    .login-box h2 {
+      margin-bottom: 30px;
+      font-family: 'Segoe UI', sans-serif;
     }
 
-    input[type="text"], input[type="password"] {
-        width: 100%;
-        padding: 10px;
-        margin-bottom: 15px;
-        border: none;
-        border-radius: 5px;
-        box-sizing: border-box;
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
     }
 
-    button {
-        width: 100%;
-        padding: 10px;
-        background-color: #3897f0;
-        color: white;
-        font-weight: bold;
-        border: none;
-        border-radius: 5px;
-        cursor: pointer;
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      background: #ffdc80;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
     }
 
-    button:hover {
-        background-color: #2a78c4;
+    .login-box button:hover {
+      background: #ffc107;
     }
 
-    .footer {
-        margin-top: 15px;
-        font-size: 12px;
-        color: #ddd;
+    .login-box p {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #ddd;
     }
-</style>
+  </style>
 </head>
 <body>
-
-<div class="login-box">
-    <h1>Social Login</h1>
+  <div class="login-box">
+    <h2>Social Login</h2>
     <form action="/login" method="POST">
-        <input type="text" name="email" placeholder="Email" required>
-        <input type="password" name="password" placeholder="Password" required>
-        <button type="submit">Log In</button>
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit">Login</button>
     </form>
-    <div class="footer">
-        Welcome to Recovery
-    </div>
-</div>
-
+    <p>Welcome back! Please log in to continue.</p>
+  </div>
 </body>
 </html>
